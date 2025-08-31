@@ -1,0 +1,12 @@
+[project]
+name = "shor-s-algorithm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8.10"
+dependencies = [
+    "pyshark>=0.6",
+    "qiskit==0.24.1",
+    "qiskit-aqua==0.8.2",
+    "streamlit>=1.40.1",
+]

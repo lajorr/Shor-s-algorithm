@@ -29,8 +29,8 @@ def get_decrypted_values (enc_aes_key_b64, enc_message_b64):
         
         p, q = quantum_shor_factor(N)
         
-        print(f'p::: {p}')
-        print(f'q::: {q}')
+        # print(f'p::: {p}')
+        # print(f'q::: {q}')
         if not p or not q:
             
             raise ValueError("Failed to factor N using quantum algorithm")
@@ -46,7 +46,7 @@ def get_decrypted_values (enc_aes_key_b64, enc_message_b64):
             decrypted_hex = rsa.decrypt(aes_key_digits)
             decrypted_hex = decrypted_hex.zfill(32) 
             
-            print(f'decrypted_hex::: {decrypted_hex}')
+            # print(f'decrypted_hex::: {decrypted_hex}')
             aes_key_int = int(decrypted_hex, 16)
             aes = MyAES(aes_key_int)
             
